@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSV Enterprises | Premium Interiors</title>
+<style>
+body{margin:0;font-family:Arial;background:#0f172a;color:#f1f5f9;scroll-behavior:smooth}
+header,nav,footer{background:#020617;text-align:center;padding:15px}
+nav{position:sticky;top:0}
+nav a{color:#38bdf8;margin:0 10px;text-decoration:none}
+section{padding:80px 20px;max-width:1100px;margin:auto}
+.hero h2{font-size:50px}
+.btn{background:#38bdf8;padding:14px 28px;border-radius:8px;color:#020617;text-decoration:none;display:inline-block;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#020617;padding:25px;border-radius:12px;transition:0.3s}
+.card:hover{transform:translateY(-10px)}
+.gallery img{width:100%;border-radius:12px}
+.timeline{border-left:2px solid #38bdf8;padding-left:20px}
+.timeline div{margin-bottom:20px}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;padding:15px;border-radius:50%;color:white}
+.contact-box{background:#020617;padding:20px;border-radius:12px;line-height:1.8}
+.visit-card{width:100%;max-width:500px;border-radius:12px;margin-top:20px}
+.faq{margin-bottom:15px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>SSV ENTERPRISES</h1>
+<p>Complete Interior & Exterior Solutions</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#process">Process</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Design. Build. Transform.</h2>
+<p>We create beautiful, functional, and lasting spaces in Vizag</p>
+<a class="btn" href="#contact">Get Free Consultation</a>
+<a class="btn" href="https://wa.me/919866421645">WhatsApp Now</a>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card"><h3>Full Home Interiors</h3><p>Complete design and execution for homes.</p></div>
+<div class="card"><h3>Modular Kitchen</h3><p>Modern and space-saving kitchen solutions.</p></div>
+<div class="card"><h3>Wardrobes</h3><p>Elegant storage with premium materials.</p></div>
+<div class="card"><h3>Office Interiors</h3><p>Professional office design for productivity.</p></div>
+<div class="card"><h3>Exterior Work</h3><p>Stylish building elevation and painting.</p></div>
+<div class="card"><h3>Renovation</h3><p>Transform your old space into modern design.</p></div>
+</div>
+</section>
+
+<section id="process">
+<h2>Our Process</h2>
+<div class="timeline">
+<div><strong>Consultation:</strong> Understanding your needs</div>
+<div><strong>Design:</strong> 3D planning & layout</div>
+<div><strong>Execution:</strong> Skilled team work</div>
+<div><strong>Delivery:</strong> On-time completion</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Our Projects</h2>
+<div class="grid gallery">
+<img src="img1.jpg">
+<img src="img2.jpg">
+<img src="img3.jpg">
+<img src="img4.jpg">
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>SSV Enterprises is a trusted name in Vizag for interior and exterior solutions. We specialize in delivering high-quality, durable, and stylish designs tailored to each client's needs. Our mission is to transform spaces into beautiful environments that reflect your personality and lifestyle.</p>
+</section>
+
+<section id="faq">
+<h2>Frequently Asked Questions</h2>
+<div class="faq"><strong>How much does interior design cost?</strong><br>Costs depend on size and requirements.</div>
+<div class="faq"><strong>How long will the project take?</strong><br>Usually 2–6 weeks depending on work.</div>
+<div class="faq"><strong>Do you provide materials?</strong><br>Yes, we provide complete solutions.</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact-box">
+<p><strong>Contact Person:</strong> G. Rajasekhar</p>
+<p><strong>Phone / WhatsApp:</strong> +91 9866421645</p>
+<p><strong>Address:</strong><br>
+D.No. 49-1-8/1, Near Petrol Bunk,<br>
+Main Road, Akkayyapalem,<br>
+Visakhapatnam, Andhra Pradesh - 530016</p>
+</div>
+
+<h3>Business Card</h3>
+<img class="visit-card" src="card.jpg">
+</section>
+
+<a class="whatsapp" href="https://wa.me/919866421645">??</a>
+
+<footer>
+<p>© 2026 SSV Enterprises</p>
+</footer>
+
+</body>
+</html>
